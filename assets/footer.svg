@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="Travaillons ensemble"><style>
+@keyframes up{from{opacity:.35;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes dash{to{stroke-dashoffset:-1000}}
+@keyframes sweep{0%{transform:translateX(-200px) skewX(-20deg)}35%,100%{transform:translateX(1500px) skewX(-20deg)}}
+.up{animation:up .8s cubic-bezier(.2,.8,.2,1) both}
+.pulse{animation:pulse 2s ease-in-out infinite}
+.run{animation:dash 9s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="1200" height="200" rx="22" fill="#151515"/><path class="run" d="M0 40Q300 0 600 40T1200 40" fill="none" stroke="#D6F26B" stroke-width="2" stroke-dasharray="120 80"/><g class="up"><text x="600" y="102" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="38" font-weight="800" fill="#D6F26B" text-anchor="middle" letter-spacing="4">TRAVAILLONS ENSEMBLE</text></g><text x="600" y="140" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#F2F2EE" text-anchor="middle">Stages en développement, collaborations et nouveaux défis techniques.</text><text x="600" y="176" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" font-weight="400" fill="#B4B4AC" text-anchor="middle" letter-spacing="3">OUSSAMA OUCHEFOUNE · FULL-STACK · CORSE, FRANCE</text></svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" width="200" height="48" role="img" aria-label="LINKEDIN"><style>
+@keyframes up{from{opacity:.35;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes dash{to{stroke-dashoffset:-1000}}
+@keyframes sweep{0%{transform:translateX(-200px) skewX(-20deg)}35%,100%{transform:translateX(1500px) skewX(-20deg)}}
+.up{animation:up .8s cubic-bezier(.2,.8,.2,1) both}
+.pulse{animation:pulse 2s ease-in-out infinite}
+.run{animation:dash 9s linear infinite}
+.shine{transform:translateX(-200px);animation:sweep 4s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><clipPath id="c"><rect width="200" height="48" rx="12"/></clipPath></defs><g clip-path="url(#c)"><rect width="200" height="48" fill="#151515"/><rect class="shine" width="45" height="48" fill="#D6F26B" fill-opacity=".25"/></g><rect x="1" y="1" width="198" height="46" rx="11" fill="none" stroke="#D6F26B" stroke-width="1.5"/><text x="100" y="30" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="800" fill="#D6F26B" text-anchor="middle" letter-spacing="1">LINKEDIN  ↗</text></svg>

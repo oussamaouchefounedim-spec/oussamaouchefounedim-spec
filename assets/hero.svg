@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Oussama Ouchefoune, développeur full-stack, disponible pour un stage"><style>
+@keyframes up{from{opacity:.35;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes dash{to{stroke-dashoffset:-1000}}
+@keyframes sweep{0%{transform:translateX(-200px) skewX(-20deg)}35%,100%{transform:translateX(1500px) skewX(-20deg)}}
+.up{animation:up .8s cubic-bezier(.2,.8,.2,1) both}
+.pulse{animation:pulse 2s ease-in-out infinite}
+.run{animation:dash 9s linear infinite}
+
+@keyframes grid{to{transform:translate(40px,40px)}}
+@keyframes float{50%{transform:translate(-40px,30px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes wave{to{transform:translateX(-600px)}}
+@keyframes role{0%{opacity:0;transform:translateY(10px)}4%,30%{opacity:1;transform:translateY(0)}34%,100%{opacity:0;transform:translateY(-10px)}}
+.grid{animation:grid 6s linear infinite}.o1{animation:float 11s ease-in-out infinite}.o2{animation:float 14s ease-in-out infinite reverse}
+.spin{animation:spin 7s linear infinite}.spin.r{animation:spin 16s linear infinite reverse}
+.wave{animation:wave 9s linear infinite}.w2{animation-duration:6s}
+.role{animation:role 12s ease-in-out infinite both}.rest{opacity:0}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151515"/><stop offset=".55" stop-color="#252525"/><stop offset="1" stop-color="#343434"/></linearGradient>
+<linearGradient id="sh" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="500" y2="0" spreadMethod="repeat"><stop offset="0" stop-color="#D6F26B"/><stop offset=".45" stop-color="#D6F26B"/><stop offset=".5" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#D6F26B"/><stop offset="1" stop-color="#D6F26B"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="500 0" dur="4s" repeatCount="indefinite"/></linearGradient>
+<radialGradient id="orb"><stop offset="0" stop-color="#D6F26B" stop-opacity=".28"/><stop offset="1" stop-color="#D6F26B" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern>
+<clipPath id="c"><rect width="1200" height="360" rx="22"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="360" fill="url(#bg)"/>
+<rect class="grid" x="-40" y="-40" width="1280" height="440" fill="url(#grid)"/>
+<circle class="o1" cx="1010" cy="70" r="230" fill="url(#orb)"/><circle class="o2" cx="120" cy="340" r="200" fill="url(#orb)"/>
+<g transform="translate(985,165)" fill="none" stroke="#D6F26B">
+<circle r="112" stroke-opacity=".18"/><circle class="spin" r="112" stroke-width="3" stroke-dasharray="90 614"/>
+<circle r="82" stroke-opacity=".12"/><circle class="spin r" r="82" stroke-width="2" stroke-dasharray="4 14" stroke-opacity=".7"/>
+</g>
+<text x="985" y="188" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="64" font-weight="700" fill="#D6F26B" text-anchor="middle">&lt;/&gt;</text>
+<path class="wave w1" fill="#D6F26B" fill-opacity=".07" d="M0 310Q150 270 300 310T600 310T900 310T1200 310T1500 310T1800 310V360H0Z"/>
+<path class="wave w2" fill="#D6F26B" fill-opacity=".11" d="M0 325Q150 355 300 325T600 325T900 325T1200 325T1500 325T1800 325V360H0Z"/></g>
+<g class="up" style="animation-delay:0.00s"><rect x="70" y="48" width="380" height="34" rx="17" fill="#D6F26B" fill-opacity=".1" stroke="#D6F26B" stroke-opacity=".5"/>
+<circle class="pulse" cx="92" cy="65" r="6" fill="#D6F26B"/><text x="108" y="71" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#D6F26B" letter-spacing="2">DISPONIBLE POUR UN STAGE</text></g>
+<g class="up" style="animation-delay:0.20s"><text x="68" y="158" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="66" font-weight="800" fill="#F2F2EE" letter-spacing="1">OUSSAMA</text></g>
+<g class="up" style="animation-delay:0.30s"><text x="68" y="228" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="66" font-weight="800" fill="url(#sh)" letter-spacing="1">OUCHEFOUNE</text></g>
+<g class="role" style="animation-delay:0s"><text x="72" y="276" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="21" font-weight="400" fill="#B4B4AC" >› Développeur full-stack · PHP, MySQL, JavaScript</text></g><g class="role rest" style="animation-delay:4s"><text x="72" y="276" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="21" font-weight="400" fill="#B4B4AC" >› Étudiant en Licence 3 Informatique · Corte</text></g><g class="role rest" style="animation-delay:8s"><text x="72" y="276" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="21" font-weight="400" fill="#B4B4AC" >› De la base de données à l&#x27;interface utilisateur</text></g></svg>

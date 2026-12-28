@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 58" width="640" height="58" role="img" aria-label="MES PROJETS EN LIGNE"><style>
+@keyframes up{from{opacity:.35;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes dash{to{stroke-dashoffset:-1000}}
+@keyframes sweep{0%{transform:translateX(-200px) skewX(-20deg)}35%,100%{transform:translateX(1500px) skewX(-20deg)}}
+.up{animation:up .8s cubic-bezier(.2,.8,.2,1) both}
+.pulse{animation:pulse 2s ease-in-out infinite}
+.run{animation:dash 9s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="640" height="58" rx="14" fill="#151515"/><rect x="12" y="11" width="50" height="36" rx="9" fill="#D6F26B"/><text x="37" y="36" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="19" font-weight="800" fill="#151515" text-anchor="middle">01</text><g class="up"><text x="78" y="37" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#F2F2EE" letter-spacing="2">MES PROJETS EN LIGNE</text></g><path d="M403 29H618" stroke="#D6F26B" stroke-opacity=".5" stroke-width="2" stroke-dasharray="2 8" class="run"/><circle class="pulse" cx="624" cy="29" r="4" fill="#D6F26B"/></svg>
