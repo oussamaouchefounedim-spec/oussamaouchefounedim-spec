@@ -2,29 +2,38 @@
 
 # OUSSAMA OUCHEFOUNE
 
-### ENGINEERING · SOFTWARE DEVELOPMENT · LOCAL AI
+### SOFTWARE DEVELOPER · COMPUTER SCIENCE STUDENT · BUILDER
 
-**I build practical digital systems — from engineering tools to software applications.**
+**I turn technical ideas into structured, useful software.**
 
-<br>
+<p>
+  <a href="https://github.com/oussamaouchefounedim-spec">
+    <img src="https://img.shields.io/badge/GitHub-Explore%20my%20code-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/oussama-ouchefoune-703275280/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:oussama.ouchefoune.dim@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Get%20in%20touch-6C8CFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p>
 
-<a href="https://github.com/oussamaouchefounedim-spec?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE_PROJECTS-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects">
-</a>
-<a href="https://oussamaouchefoune.wuaze.com">
-  <img src="https://img.shields.io/badge/PORTFOLIO-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
-</a>
-<a href="https://www.linkedin.com/in/oussama-ouchefoune-703275280">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=oussamaouchefounedim-spec&style=flat-square&color=4F46E5&label=PROFILE+VIEWS" alt="Profile views">
+<p>
+  <img src="https://img.shields.io/badge/FOCUS-Software%20Engineering-172033?style=flat-square" alt="Software engineering">
+  <img src="https://img.shields.io/badge/INTEREST-Cybersecurity-172033?style=flat-square" alt="Cybersecurity">
+  <img src="https://img.shields.io/badge/INTEREST-Local%20AI-172033?style=flat-square" alt="Local AI">
+  <img src="https://img.shields.io/badge/LOCATION-France-172033?style=flat-square" alt="France">
+</p>
 
 </div>
 
 ---
+
+<div align="center">
+
+`01 / PROFILE` &nbsp; · &nbsp; `02 / PROJECTS` &nbsp; · &nbsp; `03 / TECHNOLOGY` &nbsp; · &nbsp; `04 / EDUCATION` &nbsp; · &nbsp; `05 / CONTACT`
+
+</div>
 
 ## 01 — PROFILE
 
@@ -32,231 +41,423 @@
 <tr>
 <td width="62%" valign="top">
 
-### Engineering mindset. Software in practice.
+### Hello, I'm Oussama.
 
-My background combines **Mechanical Engineering** with **Instrumentation, Measurement and Quality**. I am interested in applying this engineering approach to software: understanding constraints, structuring solutions, testing behavior and documenting results.
+I am a **third-year Computer Science student** at **Université de Corse Pascal Paoli**, focused on software development and practical computing projects.
 
-My current technical interests include:
+I enjoy designing and building applications, understanding how systems work, solving technical problems and improving software through iteration.
 
-- Software development and web applications
-- Metrology, instrumentation and maintenance
-- Local AI and hardware-aware applications
-- Defensive cybersecurity and automation
-- Database design and technical problem-solving
+My interests are centred on:
+
+- **Software engineering:** application design, programming and maintainable code.
+- **Web development:** interactive interfaces, backend logic and database-driven applications.
+- **Cybersecurity:** defensive tools, local analysis and endpoint protection concepts.
+- **Artificial intelligence:** local models, portable AI applications and resource-aware execution.
+- **Computer systems:** architecture, data structures and operating environments.
 
 </td>
 <td width="38%" valign="top">
 
-### WORKING PRINCIPLES
+### DEVELOPER SNAPSHOT
 
-| Principle | Approach |
+| | |
 |---|---|
-| Understand | Define the real problem |
-| Design | Keep systems structured |
-| Build | Prefer practical solutions |
-| Verify | Test before claiming |
-| Improve | Document and iterate |
+| **Role** | Computer Science Student |
+| **Current level** | Licence 3 |
+| **University** | Université de Corse |
+| **Location** | France |
+| **Looking for** | Software development internship |
+| **Languages** | C · C++ · Java · Python · PHP · JavaScript |
+
+<br>
+
+**Principle**
+
+> Understand the problem.  
+> Design the solution.  
+> Build. Test. Improve.
 
 </td>
 </tr>
 </table>
 
----
+## 02 — PROJECT PORTFOLIO
 
-## 02 — FEATURED PROJECTS
-
-Selected public repositories. Each project card links directly to its source.
+A selection of academic and personal projects. The descriptions distinguish implemented work, active development and project concepts.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ CyberShield
+### 🛡️ CyberShield Advanced
 
-**Local security analysis · Python · Defensive security**
+**LOCAL CYBERSECURITY · DESKTOP · DEFENSIVE SECURITY**
 
-A local-first desktop security project for file, URL and email analysis, with a Chromium extension and offline assistant.
+A local-first security prototype exploring file analysis, threat detection, quarantine, restoration and endpoint monitoring.
 
-**What it includes**
-- Local file and folder analysis
-- URL and email checks on demand
-- Quarantine and scan history
-- Chromium extension
-- Windows and Ubuntu support
+**Implemented and tested components**
+- Local file analysis with YARA integration.
+- Local ML components, including MiniLM and an EMBER classifier.
+- Quarantine, integrity checks and secure restoration workflows.
+- Monitoring of USB devices and the Downloads folder.
+- Detection of suspicious mass-renaming and deletion activity.
+- Incident monitoring and desktop notifications.
+- French, English and Arabic interface support.
 
-**Project status:** Development temporarily paused. No stable release is currently offered; distribution remains blocked pending security review.
+**Validation status**
 
-<a href="https://github.com/oussamaouchefounedim-spec/CyberShield">
-  <img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View CyberShield source">
-</a>
+A previous project test report recorded **141 tests passed, 0 failed and 1 ignored**. Some human validation checks remained outstanding. This is a development prototype, not a certified antivirus product.
 
-</td>
-<td width="50%" valign="top">
-
-### 🎓 CampusLink
-
-**Student community · PHP · MySQL**
-
-A student platform designed to help people offer or request help, share skills and collaborate.
-
-**Technology**
-- Native PHP
-- MySQL with PDO
-- HTML, CSS and JavaScript
-- XAMPP development environment
-
-**Current capabilities**
-- Student accounts and authentication
-- Community posts
-- Requests for help
-- Student dashboard
-
-**Project status:** In development.
-
-<a href="https://github.com/oussamaouchefounedim-spec/-CampusLink">
-  <img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View CampusLink source">
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🗺️ HTB Corse Time Machine
-
-**Network visualization · TypeScript**
-
-A project focused on temporal visualization of the HTB Corsica network, scenario simulation and impact analysis.
-
-**Focus**
-- Time-based network representation
-- Scenario exploration
-- Impact visualization
-
-<a href="https://github.com/oussamaouchefounedim-spec/htb-corse-time-machine-stories">
-  <img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View HTB Corse Time Machine source">
-</a>
+**Technology direction:** Python · YARA · MiniLM · EMBER · Windows security APIs
 
 </td>
 <td width="50%" valign="top">
 
 ### 🧠 NOVA — Portable Local AI
 
-**Independent project · Local inference · Portable computing**
+**LOCAL AI · DESKTOP APPLICATION · PORTABLE COMPUTING**
 
-An ongoing concept for a USB-based AI environment designed to run locally and adapt to the host computer's available resources.
+A portable AI environment designed to run from a USB drive, keeping the application, runtime and local models together.
 
-**Design goals**
-- Local model execution
-- CPU/GPU resource-aware adaptation
-- Portable application and runtime
-- Chat-based interaction
-- Image and document workflows
+**Development objectives**
+- Local model execution through Ollama.
+- Automatic detection of CPU, RAM and available GPU resources.
+- Hardware-aware model and inference configuration.
+- A modern chat-oriented desktop interface.
+- Image and document analysis workflows.
+- Temporary chat sessions with cleanup.
+- Operation without a visible terminal window.
 
-**Project status:** In development. A public repository link is not listed here until it is published.
+**Technical work recorded**
+- .NET 10 application build and Windows x64 publishing.
+- Portable Ollama runtime integration.
+- Hardware detection and smoke tests.
+- Local model execution experiments.
+
+**Status:** In development; not presented as a finished public release.
+
+**Technology:** C# · .NET 10 · Ollama · Local LLMs
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 CampusLink
+
+**FULL-STACK WEB · STUDENT COMMUNITY**
+
+A student-oriented web platform designed to let users share information, publish posts, offer help and submit requests.
+
+**Application components**
+- User accounts and authentication.
+- Categories and community posts.
+- Requests and student interactions.
+- A dashboard for authenticated users.
+
+**Technology**
+- Native PHP, without a framework.
+- MySQL database with PDO.
+- HTML · CSS · JavaScript.
+- XAMPP development environment.
+
+**Status:** Personal development project.
+
+</td>
+<td width="50%" valign="top">
+
+### 🧩 iTRi — Agency Management Platform
+
+**WEB APPLICATION · BUSINESS WORKFLOWS**
+
+A personal project focused on managing the activities of a web agency in one application.
+
+**Planned functional areas**
+- Project and client follow-up.
+- Quotes and contracts.
+- Invoice management.
+- Support tickets.
+- Appointment management.
+
+The project description is based on the scope listed in my CV. A specific framework or production deployment is not claimed here.
+
+**Status:** Personal project.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📱 CorseStation
+
+**DIGITAL SERVICES · WEB · ANDROID**
+
+A digital services platform concept designed around three connected parts:
+
+- A public website.
+- An Android application.
+- An administration area.
+
+The project explores how a service platform can provide a consistent experience across web, mobile and administration interfaces.
+
+**Status:** Personal project. Detailed implementation technologies and release status are not asserted here.
+
+</td>
+<td width="50%" valign="top">
+
+### 🛒 Dynamic E-commerce
+
+**FULL-STACK WEB · ONLINE STORE**
+
+A dynamic e-commerce project covering the main workflows of an online store.
+
+**Functional scope**
+- Product management.
+- Customer accounts and user spaces.
+- Order management.
+- Payment workflow concepts.
+
+**Technology identified in my CV**
+
+`HTML` · `CSS` · `JavaScript` · `PHP`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🖥️ Harvard 16-bit Processor
+
+**COMPUTER ARCHITECTURE · ACADEMIC PROJECT**
+
+Academic design of a 16-bit processor based on the **Harvard architecture**, using simulation tools and low-level programming concepts.
+
+**Focus areas**
+- Processor architecture.
+- Instruction and data organisation.
+- Low-level computing concepts.
+- Simulation and design reasoning.
+
+</td>
+<td width="50%" valign="top">
+
+### 📚 C++ Data Structures Library
+
+**C++ · DATA STRUCTURES · ACADEMIC PROJECT**
+
+A C++ library developed to practise the implementation and management of fundamental data structures.
+
+**Main components**
+- Stack management.
+- Queue management.
+- Data organisation.
+- Core C++ programming concepts.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧰 PC Assembly & Configuration
+
+**COMPUTER SYSTEMS · HARDWARE**
+
+A practical project involving the complete assembly and configuration of a desktop computer.
+
+**Work covered**
+- Component assembly.
+- Hardware compatibility checks.
+- Operating system installation.
+- Initial system configuration.
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 Personal Portfolio
+
+**WEB DEVELOPMENT · PERSONAL BRAND**
+
+A personal website created to present my profile, technical skills and software projects.
+
+The GitHub profile README is being developed as a single-file, GitHub-native version of this portfolio.
+
+<a href="https://oussamaouchefoune.wuaze.com">Open the current personal website ↗</a>
 
 </td>
 </tr>
 </table>
 
----
+### Project architecture — from idea to tested software
 
-## 03 — TECHNOLOGY
+```mermaid
+flowchart TD
+    A["Problem / Idea"] --> B["Requirements & Scope"]
+    B --> C["Technical Design"]
+    C --> D["Implementation"]
+    D --> E["Testing & Debugging"]
+    E --> F{"Validation"}
+    F -->|Needs improvement| D
+    F -->|Validated| G["Documentation"]
+    G --> H["Release / Demonstration"]
+```
 
-<div align="center">
+<details>
+<summary><strong>CyberShield — high-level component map</strong></summary>
 
-**PROGRAMMING**
+```mermaid
+flowchart LR
+    A["User / System Events"] --> B["Input Validation"]
+    B --> C["Local Analysis Engine"]
+    C --> D["YARA Rules"]
+    C --> E["Local ML Models"]
+    C --> F["Behaviour Monitoring"]
+    D --> G["Detection & Risk Decision"]
+    E --> G
+    F --> G
+    G --> H["Alert / Report"]
+    G --> I["Quarantine Workflow"]
+    I --> J["Verification & Restore"]
+```
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,php,js&theme=dark" alt="Python, C, C++, Java, PHP and JavaScript">
+This diagram represents the documented high-level project components. It is not a claim that every possible detection path is fully certified or production-ready.
 
-**WEB & DATABASE**
+</details>
 
-<img src="https://skillicons.dev/icons?i=html,css,mysql&theme=dark" alt="HTML, CSS and MySQL">
+<details>
+<summary><strong>NOVA — portable local AI flow</strong></summary>
 
-**DEVELOPMENT ENVIRONMENTS**
+```mermaid
+flowchart TD
+    A["Launch from USB"] --> B["Detect Host Resources"]
+    B --> C["Estimate Safe Memory Budget"]
+    C --> D["Select Runtime & Model Settings"]
+    D --> E["Start Local Ollama Runtime"]
+    E --> F["Create Temporary Chat Session"]
+    F --> G["Local Inference"]
+    G --> H["Display Response"]
+    H --> I["Clean Temporary Session on Exit"]
+```
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,windows,vscode&theme=dark" alt="Git, GitHub, Linux, Windows and Visual Studio Code">
+This illustrates the intended resource-aware workflow. Some steps remain under development and validation.
 
-</div>
+</details>
 
----
-
-## 04 — ENGINEERING × SOFTWARE
+## 03 — TECHNOLOGY & TOOLKIT
 
 <table>
 <tr>
-<th align="left">ENGINEERING</th>
-<th align="left">APPLICATION DEVELOPMENT</th>
-<th align="left">SYSTEMS & SECURITY</th>
-</tr>
-<tr>
-<td valign="top">
+<td width="50%" valign="top">
 
-- Instrumentation
-- Measurement
-- Metrology
-- Maintenance
-- Quality methods
+### Programming languages
+
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
+
+### Web development
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
 
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 
-- PHP applications
-- Front-end development
-- Backend logic
-- MySQL / PDO
-- Application structure
+### Data & development tools
 
-</td>
-<td valign="top">
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code">
+  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white" alt="XAMPP">
+</p>
 
-- Local AI exploration
-- Defensive security
-- File and URL analysis
-- Automation
-- Hardware-aware software
+### Current technical exploration
+
+<p>
+  <img src="https://img.shields.io/badge/C%23-68217A?style=flat-square&logo=csharp&logoColor=white" alt="C sharp">
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET">
+  <img src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
+  <img src="https://img.shields.io/badge/YARA-334155?style=flat-square" alt="YARA">
+  <img src="https://img.shields.io/badge/Local%20LLMs-334155?style=flat-square" alt="Local LLMs">
+</p>
 
 </td>
 </tr>
 </table>
 
----
+> The toolkit reflects technologies identified in my CV and project work. Some items are used in completed coursework, while others are part of ongoing personal development.
 
-## 05 — GITHUB
+## 04 — EDUCATION
+
+| Period | Programme | Institution |
+|---|---|---|
+| **2026–2027** | Licence 3 — Sciences et Technologies, Computer Science | Université de Corse Pascal Paoli · France |
+| **2025–2026** | Licence 2 — Sciences et Technologies | Université de Corse Pascal Paoli · France |
+| **2024–2025** | Licence 2 — Computer Science | Université de Sétif · Algeria |
+| **2023–2024** | Licence 1 — Computer Science | Université de Sétif · Algeria |
+| **2022–2023** | Baccalauréat — Mathematics | Lycée Taher Arghib · Algeria |
+
+## 05 — LANGUAGES
+
+| Language | Level |
+|---|---|
+| French | B2 |
+| English | Advanced |
+| Arabic | Advanced |
+| Berber | Native |
+
+## 06 — HOW I APPROACH DEVELOPMENT
+
+```text
+01  DISCOVER       Understand the user's problem and constraints.
+02  BREAK DOWN     Convert requirements into clear components.
+03  DESIGN         Choose a simple, maintainable architecture.
+04  IMPLEMENT      Build in small, verifiable steps.
+05  TEST           Check expected behaviour and edge cases.
+06  DOCUMENT       Explain how the solution works and its limits.
+07  ITERATE        Improve based on evidence and feedback.
+```
+
+## 07 — CONTACT & LINKS
 
 <div align="center">
 
-<a href="https://github.com/oussamaouchefounedim-spec?tab=repositories">
-  <img src="https://img.shields.io/badge/PUBLIC_REPOSITORIES-BROWSE-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="Browse public repositories">
+<a href="mailto:oussama.ouchefoune.dim@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-oussama.ouchefoune.dim%40gmail.com-6C8CFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Oussama">
 </a>
-<a href="https://github.com/oussamaouchefounedim-spec?tab=stars">
-  <img src="https://img.shields.io/badge/STARRED_PROJECTS-EXPLORE-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore starred projects">
-</a>
-
-</div>
-
-I prefer keeping this section linked to GitHub itself rather than embedding third-party statistics images that can fail to load or become outdated. The repository list, commit history, issues and contribution graph remain available directly on GitHub.
-
----
-
-## 06 — CONTACT
-
-<div align="center">
 
 <a href="https://github.com/oussamaouchefounedim-spec">
-  <img src="https://img.shields.io/badge/GITHUB-oussamaouchefounedim--spec-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/GITHUB-View%20repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories">
 </a>
-<a href="https://www.linkedin.com/in/oussama-ouchefoune-703275280">
-  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+
+<a href="https://www.linkedin.com/in/oussama-ouchefoune-703275280/">
+  <img src="https://img.shields.io/badge/LINKEDIN-Professional%20profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile">
 </a>
+
 <a href="https://oussamaouchefoune.wuaze.com">
-  <img src="https://img.shields.io/badge/PORTFOLIO-VISIT-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+  <img src="https://img.shields.io/badge/WEBSITE-Current%20portfolio-334155?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Current personal website">
 </a>
 
 <br><br>
 
-**Engineering thinking. Software building. Continuous improvement.**
+**Open to software development internships, technical collaboration and challenging projects.**
 
-<sub>PROFILE README · BUILT WITH GITHUB-FRIENDLY MARKDOWN</sub>
+<br>
+
+`BUILD WITH PURPOSE` &nbsp; · &nbsp; `TEST WITH DISCIPLINE` &nbsp; · &nbsp; `IMPROVE CONTINUOUSLY`
 
 </div>
+
+---
+
+<sub>Profile content based on my CV, documented project work and public profile information. Project links lead to my GitHub profile where the corresponding public source repository can be selected. Project status is stated conservatively; concepts, prototypes and validated releases are not presented as the same thing.</sub>
